@@ -12,6 +12,8 @@ import {
   Workflow,
 } from "lucide-react";
 
+export const dynamic = "force-static";
+
 const experiences = [
   {
     period: "2025.07 — PRESENT",
